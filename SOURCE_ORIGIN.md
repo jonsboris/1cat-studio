@@ -1,8 +1,6 @@
 # Source boundary and license transition
 
-This source tree contains the 1Cat Studio application. Its application license
-is `LicenseRef-1Cat-Community-1.0`; see [LICENSE](LICENSE). This is source-available
-software with specific distribution restrictions, not OSI open-source software.
+
 
 ## Historical baseline
 
@@ -66,6 +64,3 @@ behavior. Browser checks use mocked model services; they do not establish
 real GPU throughput or model quality. Record exact results in
 `studio/docs/independent-source-validation.md`.
 
-Before offering a commercial license, the project owners should verify their
-rights to license contributor-owned application changes and have the final
-commercial terms reviewed. Automated source checks cannot establish either.
